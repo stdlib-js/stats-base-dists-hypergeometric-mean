@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-12-19)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`fe57f03`](https://github.com/stdlib-js/stdlib/commit/fe57f03870da8a4302e98204e349658a98eac348) - **refactor:** use `constants/float64/nan` in `stats/base/dists/hypergeometric/mean` [(#17645)](https://github.com/stdlib-js/stdlib/pull/17645) _(by Archit Mishra)_
 -   [`fed47c5`](https://github.com/stdlib-js/stdlib/commit/fed47c5a6a1ab89ce70e546957796748b761e6dd) - **chore:** clean-up [(#15426)](https://github.com/stdlib-js/stdlib/pull/15426) _(by Philipp Burckhardt)_
 -   [`42edb13`](https://github.com/stdlib-js/stdlib/commit/42edb13d4cebe012e89e252550b87bd8a2777135) - **test:** migrate `stats/base/dists/hypergeometric/mean` to ULP-based assertions [(#15235)](https://github.com/stdlib-js/stdlib/pull/15235) _(by Athan Reines)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -29,8 +30,9 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Archit Mishra
 -   Athan Reines
 -   Philipp Burckhardt
 -   Vishal Gaikwad
